@@ -165,7 +165,6 @@ def show_result(r):
     with st.expander("🧭 What should I do?", expanded=True):
         for tip in r["advice"]:
             st.write(f"• {tip}")
-    st.caption("This is an automatic estimate and can be wrong. New kinds of scams may not be recognised.")
 
 
 def confusion_figure(cm, title):
